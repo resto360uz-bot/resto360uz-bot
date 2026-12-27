@@ -1,64 +1,87 @@
 <p align="center">
-  <img src="assets/logo.png" width="96" alt="Resto360">
+  <a href="https://resto360.uz"><img src="assets/banner.png" alt="Resto360 and Aira — software for restaurants, cafés and coffee shops in Uzbekistan" width="100%"></a>
 </p>
 
-<h1 align="center">Resto360 · Aira</h1>
+<h1 align="center">Hi 👋, I'm Mustafa</h1>
 
-<p align="center">
-  Software for restaurants, cafés and coffee shops in Uzbekistan — from the first order to closing the shift.<br>
-  <sub>Built by the BuxaraSoft team in Bukhara</sub>
-</p>
+<h3 align="center">Founder of Resto360 &amp; Aira · BuxaraSoft</h3>
 
 <p align="center">
-  <a href="https://resto360.uz">resto360.uz</a> ·
-  <a href="https://aira.resto360.uz">aira.resto360.uz</a> ·
-  <a href="https://t.me/resto360">Telegram</a> ·
-  <a href="https://github.com/resto360uz-bot/resto360-integrations">Integration API</a> ·
-  <a href="https://buxarasoft.uz">BuxaraSoft</a>
+  <a href="https://resto360.uz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1400&color=F06A1E&center=true&vCenter=true&width=620&lines=Restaurant+software+for+Uzbekistan;POS+%C2%B7+Kitchen+%C2%B7+Stock+%C2%B7+Reports;Aira+%E2%80%94+an+AI+employee+for+restaurants;From+the+first+order+to+closing+the+shift" alt="Restaurant software for Uzbekistan"></a>
 </p>
+
+<p align="center">Building simple, reliable software that restaurants use every day — at the POS, in the kitchen and in the owner's phone.</p>
 
 ---
 
-## Resto360 — restaurant management system
+## 🚀 About me
 
-<a href="https://resto360.uz"><img src="assets/resto360.png" alt="Resto360 website" width="100%"></a>
+<img align="right" src="assets/logo.png" width="190" alt="Resto360">
 
-POS, orders, kitchen, stock and reports in one system. Runs on a Windows POS terminal, in the browser and on the waiter's phone.
+I'm **Mustafa**, founder of **BuxaraSoft** in Bukhara, Uzbekistan.
 
-- **POS & orders** — floor plan and tables, delivery and takeaway, shifts, cash, card and split payments
-- **Fiscal receipts** with the soliq.uz QR code
-- **Kitchen** — orders routed by station, kitchen display, station printers
-- **Stock** — recipes, food cost per dish, receipts, write-offs, stocktaking, purchase planning
-- **Reports** — revenue, dishes, staff, cash; a morning summary in Telegram
-- **For guests** — Telegram bot and mini app, QR menu, self-service kiosk, order queue screen, tips
-- **Integrations** — Click, Payme, Uzum Tezkor, Yandex Eats, QPOS, Didox, Asl Belgisi, Baraka360
+I build **Resto360** — a restaurant management system that already runs in cafés and restaurants across Uzbekistan: POS, kitchen, stock, reports and fiscal receipts with the soliq.uz QR code.
 
-Registered with the Ministry of Justice of the Republic of Uzbekistan (certificate No. DGU 71282).
+My second product is **Aira** — an AI employee for restaurants. The owner writes to it in plain Russian or Uzbek, and Aira builds the menu, reads supplier invoices from photos, prepares reports and tells what to buy.
 
-## Aira — an AI employee for restaurants
+My goal is simple: give every restaurant in Uzbekistan modern software that is fast, honest and easy to use.
 
-<a href="https://aira.resto360.uz"><img src="assets/aira.png" alt="Aira" width="100%"></a>
+<br clear="right">
 
-An assistant the owner talks to in plain Russian or Uzbek.
+## 🍽 My products
 
-- Builds the menu from a single message: *"margherita 45 65 85, cola 12k"* → a category, dishes and sizes with prices
-- Reads supplier invoices from photos, PDF and Excel, checks prices and posts the receipt to Resto360 stock
-- Spots dishes whose food cost went up and suggests new prices that keep the margin
-- Answers questions about revenue, shifts and stock, and tells what to buy and from whom
-- Every important change is carried out only after a person confirms it
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://resto360.uz"><img src="assets/resto360.png" alt="Resto360 website"></a>
+      <h3>Resto360</h3>
+      Restaurant management system: POS and tables, kitchen display, stock with recipes and food cost, reports, Telegram bot and mini app, self-service kiosk, delivery and payment integrations.<br><br>
+      Registered with the Ministry of Justice of Uzbekistan (No. DGU 71282).<br><br>
+      <a href="https://resto360.uz"><b>resto360.uz →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://aira.resto360.uz"><img src="assets/aira.png" alt="Aira"></a>
+      <h3>Aira</h3>
+      AI employee for restaurants: builds the menu from one message, reads invoices and posts them to stock, spots rising food cost and suggests prices, answers questions about revenue and shifts. Every important change is confirmed by a person.<br><br>
+      <a href="https://aira.resto360.uz"><b>aira.resto360.uz →</b></a>
+    </td>
+  </tr>
+</table>
 
-## For developers
+For developers: [Resto360 integration API](https://github.com/resto360uz-bot/resto360-integrations) — OpenAPI, Postman collection and examples.
 
-Public API documentation for Resto360 — OpenAPI spec, Postman collection and examples:
-**[resto360-integrations](https://github.com/resto360uz-bot/resto360-integrations)**
+## 🤝 Connect
+
+<p align="center">
+  <a href="https://t.me/resto360" title="Telegram channel"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="40" height="40" alt="Telegram"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://t.me/BuxaraSoftUz" title="BuxaraSoft on Telegram"><img src="https://cdn.simpleicons.org/telegram/1B2A41" width="40" height="40" alt="BuxaraSoft Telegram"></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:resto360uz@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" alt="Email"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://resto360.uz" title="resto360.uz"><img src="assets/logo.png" width="40" height="40" alt="resto360.uz"></a>
+</p>
+
+## 💻 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,react,vite,python,fastapi,sqlite,electron,docker,linux,git,github,vscode&theme=light&perline=13" alt="TypeScript, Node.js, React, Vite, Python, FastAPI, SQLite, Electron, Docker, Linux, Git, GitHub, VS Code">
+</p>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=resto360uz-bot&background=FFFFFF&border=F3E3D6&ring=F06A1E&fire=F06A1E&currStreakNum=1B2A41&sideNums=1B2A41&currStreakLabel=F06A1E&sideLabels=56606F&dates=8A94A3&border_radius=14" alt="GitHub streak">
+</p>
+
+## 📈 Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=resto360uz-bot&bg_color=FFFFFF&color=1B2A41&line=F06A1E&point=1B2A41&area=true&area_color=F06A1E&hide_border=true&radius=14" alt="Contribution graph" width="100%">
+</p>
 
 <details>
 <summary><b>Русский</b></summary>
 
-**Resto360** — система управления рестораном: касса, заказы, кухня, склад с техкартами и себестоимостью, отчёты, фискальные чеки с QR soliq.uz, Telegram-бот и мини-приложение, киоск самообслуживания, агрегаторы доставки и платёжные интеграции.
+Я Мустафа, основатель BuxaraSoft (Бухара). Делаю **Resto360** — систему управления рестораном: касса, кухня, склад, отчёты, фискальные чеки с QR soliq.uz, Telegram-бот и мини-приложение, киоск, доставка и оплаты. И **Aira** — AI-сотрудника для ресторана: владелец пишет обычными словами, а Aira создаёт меню, разбирает накладные с фото, готовит отчёты и список закупок.
 
-**Aira** — AI-сотрудник для ресторана: владелец пишет обычными словами, а Aira создаёт меню, разбирает накладные с фото, готовит отчёты и список закупок. Важные изменения — только после подтверждения человеком.
-
-Документация API для интеграторов: [resto360-integrations](https://github.com/resto360uz-bot/resto360-integrations).
+Сайт: [resto360.uz](https://resto360.uz) · Telegram: [@resto360](https://t.me/resto360)
 
 </details>
