@@ -66,16 +66,16 @@ My goal is simple: give every restaurant in Uzbekistan modern software that is f
       <a href="https://navbat360.uz"><b>navbat360.uz →</b></a>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/365store.png" alt="365store.uz">
+      <a href="https://365store.uz"><img src="assets/365store.png" alt="365store.uz"></a>
       <h3>365store.uz</h3>
       Online clothing store in Russian, Uzbek and English: catalogue with sizes, colours, offers and promo codes, cart, cash-on-delivery orders, loyalty and limited drops, plus an admin panel for products, orders and promotions.<br><br>
-      <b>365store.uz</b>
+      <a href="https://365store.uz"><b>365store.uz →</b></a>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/crm365.png" alt="CRM365">
+      <a href="https://crm.365store.uz"><img src="assets/crm365.png" alt="CRM365"></a>
       <h3>CRM365</h3>
       CRM for the 365 clothing store: stock by size and colour, orders from the website, Uzum Market and the shop, point of sale with barcode scanner, customers, daily sales and profit. Russian and Uzbek interface, owner and manager roles.<br><br>
-      <b>crm.365store.uz</b>
+      <a href="https://crm.365store.uz"><b>crm.365store.uz →</b></a>
     </td>
   </tr>
 </table>
