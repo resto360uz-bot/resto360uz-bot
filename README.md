@@ -89,10 +89,10 @@ My goal is simple: give every restaurant in Uzbekistan modern software that is f
       <a href="https://uzbekcrafts.com"><b>uzbekcrafts.com →</b></a>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/combojaluzi.png" alt="ComboJaluzi ERP">
+      <a href="https://combojaluzi.uz"><img src="assets/combojaluzi.png" alt="ComboJaluzi ERP"></a>
       <h3>ComboJaluzi</h3>
       ERP for a blinds manufacturer: orders and dealers, products with barcodes, warehouse, production by workshop from profile to assembly, employees with attendance and piece-rate pay, quality control, analytics, camera monitoring, plus a Telegram bot and mini app for dealers. Russian and Uzbek interface.<br><br>
-      <b>Custom ERP · Bukhara</b>
+      <a href="https://combojaluzi.uz"><b>combojaluzi.uz →</b></a>
     </td>
   </tr>
 </table>
