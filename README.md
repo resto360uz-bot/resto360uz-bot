@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi 👋, I'm Mustafa</h1>
 
-<h3 align="center">Founder of Resto360, Aira, Baraka360, Navbat360 &amp; 365store.uz · BuxaraSoft</h3>
+<h3 align="center">Founder of Resto360, Aira, Baraka360, Navbat360, 365store.uz &amp; CRM365 · BuxaraSoft</h3>
 
 <p align="center">
   <a href="https://resto360.uz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1400&color=F06A1E&center=true&vCenter=true&width=620&lines=Restaurant+software+for+Uzbekistan;POS+%C2%B7+Kitchen+%C2%B7+Stock+%C2%B7+Reports;Aira+%E2%80%94+an+AI+employee+for+restaurants;From+the+first+order+to+closing+the+shift" alt="Restaurant software for Uzbekistan"></a>
@@ -28,7 +28,7 @@ And **Baraka360** — a marketplace where shops, cafés and bars in Bukhara list
 
 **Navbat360** is an electronic queue system for clinics, banks and service centres: a visitor takes a ticket on a touch terminal, the system picks the room, staff work with one button, and the screen announces every call by voice in Russian, Uzbek and English.
 
-I also run **365store.uz** — an online clothing store with its own catalogue, loyalty and limited drops.
+I also run **365store.uz** — an online clothing store with its own catalogue, loyalty and limited drops — and **CRM365**, the system that keeps its stock, orders and sales in one place.
 
 My goal is simple: give every restaurant in Uzbekistan modern software that is fast, honest and easy to use.
 
@@ -58,9 +58,6 @@ My goal is simple: give every restaurant in Uzbekistan modern software that is f
       <a href="https://baraka360.uz"><b>baraka360.uz →</b></a>
     </td>
   </tr>
-</table>
-
-<table width="66%" align="center">
   <tr>
     <td width="33%" valign="top">
       <a href="https://navbat360.uz"><img src="assets/navbat360.png" alt="Navbat360"></a>
@@ -73,6 +70,12 @@ My goal is simple: give every restaurant in Uzbekistan modern software that is f
       <h3>365store.uz</h3>
       Online clothing store in Russian, Uzbek and English: catalogue with sizes, colours, offers and promo codes, cart, cash-on-delivery orders, loyalty and limited drops, plus an admin panel for products, orders and promotions.<br><br>
       <b>365store.uz</b>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/crm365.png" alt="CRM365">
+      <h3>CRM365</h3>
+      CRM for the 365 clothing store: stock by size and colour, orders from the website, Uzum Market and the shop, point of sale with barcode scanner, customers, daily sales and profit. Russian and Uzbek interface, owner and manager roles.<br><br>
+      <b>crm.365store.uz</b>
     </td>
   </tr>
 </table>
