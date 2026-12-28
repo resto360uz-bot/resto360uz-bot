@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi 👋, I'm Mustafa</h1>
 
-<h3 align="center">Founder of Resto360 &amp; Aira · BuxaraSoft</h3>
+<h3 align="center">Founder of Resto360, Aira &amp; Baraka360 · BuxaraSoft</h3>
 
 <p align="center">
   <a href="https://resto360.uz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1400&color=F06A1E&center=true&vCenter=true&width=620&lines=Restaurant+software+for+Uzbekistan;POS+%C2%B7+Kitchen+%C2%B7+Stock+%C2%B7+Reports;Aira+%E2%80%94+an+AI+employee+for+restaurants;From+the+first+order+to+closing+the+shift" alt="Restaurant software for Uzbekistan"></a>
@@ -24,6 +24,8 @@ I build **Resto360** — a restaurant management system that already runs in caf
 
 My second product is **Aira** — an AI employee for restaurants. The owner writes to it in plain Russian or Uzbek, and Aira builds the menu, reads supplier invoices from photos, prepares reports and tells what to buy.
 
+And **Baraka360** — a marketplace where shops, cafés and bars in Bukhara list food and goods at a discount, customers book in Telegram and pick up by code, and venues connect it to their till in one click from Resto360.
+
 My goal is simple: give every restaurant in Uzbekistan modern software that is fast, honest and easy to use.
 
 <br clear="right">
@@ -32,18 +34,24 @@ My goal is simple: give every restaurant in Uzbekistan modern software that is f
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://resto360.uz"><img src="assets/resto360.png" alt="Resto360 website"></a>
+    <td width="33%" valign="top">
+      <a href="https://resto360.uz/en/"><img src="assets/resto360.png" alt="Resto360 website"></a>
       <h3>Resto360</h3>
       Restaurant management system: POS and tables, kitchen display, stock with recipes and food cost, reports, Telegram bot and mini app, self-service kiosk, delivery and payment integrations.<br><br>
       Registered with the Ministry of Justice of Uzbekistan (No. DGU 71282).<br><br>
-      <a href="https://resto360.uz"><b>resto360.uz →</b></a>
+      <a href="https://resto360.uz/en/"><b>resto360.uz →</b></a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://aira.resto360.uz"><img src="assets/aira.png" alt="Aira"></a>
       <h3>Aira</h3>
       AI employee for restaurants: builds the menu from one message, reads invoices and posts them to stock, spots rising food cost and suggests prices, answers questions about revenue and shifts. Every important change is confirmed by a person.<br><br>
       <a href="https://aira.resto360.uz"><b>aira.resto360.uz →</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://baraka360.uz"><img src="assets/baraka360.png" alt="Baraka360"></a>
+      <h3>Baraka360</h3>
+      Marketplace of deals in shops, cafés and bars of Bukhara: venues list food, goods and promotions, customers book in Telegram, pick up by a 4-digit code and pay on the spot. Connects to Resto360 and Click.<br><br>
+      <a href="https://baraka360.uz"><b>baraka360.uz →</b></a>
     </td>
   </tr>
 </table>
