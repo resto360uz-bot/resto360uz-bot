@@ -55,6 +55,7 @@ For developers: [Resto360 integration API](https://github.com/resto360uz-bot/res
 <p align="center">
   <a href="https://t.me/resto360" title="Telegram channel"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="40" height="40" alt="Telegram"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://t.me/BuxaraSoftUz" title="BuxaraSoft on Telegram"><img src="https://cdn.simpleicons.org/telegram/1B2A41" width="40" height="40" alt="BuxaraSoft Telegram"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mustafa-muhammed-babaev-a91b61458/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=resto360uz@gmail.com" title="resto360uz@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" alt="Email"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://resto360.uz" title="resto360.uz"><img src="assets/logo.png" width="40" height="40" alt="resto360.uz"></a>
 </p>
