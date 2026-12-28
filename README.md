@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi 👋, I'm Mustafa</h1>
 
-<h3 align="center">Founder of Resto360, Aira, Baraka360 &amp; Qator360 · BuxaraSoft</h3>
+<h3 align="center">Founder of Resto360, Aira, Baraka360 &amp; Navbat360 · BuxaraSoft</h3>
 
 <p align="center">
   <a href="https://resto360.uz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1400&color=F06A1E&center=true&vCenter=true&width=620&lines=Restaurant+software+for+Uzbekistan;POS+%C2%B7+Kitchen+%C2%B7+Stock+%C2%B7+Reports;Aira+%E2%80%94+an+AI+employee+for+restaurants;From+the+first+order+to+closing+the+shift" alt="Restaurant software for Uzbekistan"></a>
@@ -26,7 +26,7 @@ My second product is **Aira** — an AI employee for restaurants. The owner writ
 
 And **Baraka360** — a marketplace where shops, cafés and bars in Bukhara list food and goods at a discount, customers book in Telegram and pick up by code, and venues connect it to their till in one click from Resto360.
 
-**Qator360** (sold as Navbat360) is an electronic queue system for clinics, banks and service centres: a visitor takes a ticket on a touch terminal, the system picks the room, staff work with one button, and the screen announces every call by voice in Russian, Uzbek and English.
+**Navbat360** is an electronic queue system for clinics, banks and service centres: a visitor takes a ticket on a touch terminal, the system picks the room, staff work with one button, and the screen announces every call by voice in Russian, Uzbek and English.
 
 My goal is simple: give every restaurant in Uzbekistan modern software that is fast, honest and easy to use.
 
@@ -58,9 +58,9 @@ My goal is simple: give every restaurant in Uzbekistan modern software that is f
       <a href="https://baraka360.uz"><b>baraka360.uz →</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://navbat360.uz"><img src="assets/qator360.png" alt="Qator360 (Navbat360)"></a>
-      <h3>Qator360</h3>
-      Electronic queue system for clinics and service centres: a ticket terminal for visitors, one-button workplace for staff, a live display board with voice announcements in Russian, Uzbek and English, and an admin panel with reports and analytics. Sold as Navbat360.<br><br>
+      <a href="https://navbat360.uz"><img src="assets/navbat360.png" alt="Navbat360"></a>
+      <h3>Navbat360</h3>
+      Electronic queue system for clinics and service centres: a ticket terminal for visitors, one-button workplace for staff, a live display board with voice announcements in Russian, Uzbek and English, and an admin panel with reports and analytics.<br><br>
       <a href="https://navbat360.uz"><b>navbat360.uz →</b></a>
     </td>
   </tr>
@@ -99,7 +99,7 @@ For developers: [Resto360 integration API](https://github.com/resto360uz-bot/res
 <details>
 <summary><b>Русский</b></summary>
 
-Я Мустафа, основатель BuxaraSoft (Бухара). Делаю **Resto360** — систему управления рестораном: касса, кухня, склад, отчёты, фискальные чеки с QR soliq.uz, Telegram-бот и мини-приложение, киоск, доставка и оплаты. И **Aira** — AI-сотрудника для ресторана: владелец пишет обычными словами, а Aira создаёт меню, разбирает накладные с фото, готовит отчёты и список закупок. А также **Baraka360** — маркетплейс скидок на еду и товары в Бухаре и **Qator360** (Navbat360) — электронную очередь для поликлиник и сервисных центров.
+Я Мустафа, основатель BuxaraSoft (Бухара). Делаю **Resto360** — систему управления рестораном: касса, кухня, склад, отчёты, фискальные чеки с QR soliq.uz, Telegram-бот и мини-приложение, киоск, доставка и оплаты. И **Aira** — AI-сотрудника для ресторана: владелец пишет обычными словами, а Aira создаёт меню, разбирает накладные с фото, готовит отчёты и список закупок. А также **Baraka360** — маркетплейс скидок на еду и товары в Бухаре и **Navbat360** — электронную очередь для поликлиник и сервисных центров.
 
 Сайт: [resto360.uz](https://resto360.uz) · Telegram: [@resto360](https://t.me/resto360)
 
