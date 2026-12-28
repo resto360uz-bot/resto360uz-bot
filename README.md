@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi 👋, I'm Mustafa</h1>
 
-<h3 align="center">Founder of Resto360, Aira, Baraka360, Navbat360, 365store.uz, CRM365, UzbekCrafts.com &amp; ComboJaluzi · BuxaraSoft</h3>
+<h3 align="center">Founder of Resto360, Aira, Baraka360, Navbat360, 365store.uz, CRM365, UzbekCrafts.com, ComboJaluzi &amp; Billify · BuxaraSoft</h3>
 
 <p align="center">
   <a href="https://resto360.uz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1400&color=F06A1E&center=true&vCenter=true&width=620&lines=Restaurant+software+for+Uzbekistan;POS+%C2%B7+Kitchen+%C2%B7+Stock+%C2%B7+Reports;Aira+%E2%80%94+an+AI+employee+for+restaurants;From+the+first+order+to+closing+the+shift" alt="Restaurant software for Uzbekistan"></a>
@@ -28,7 +28,7 @@ And **Baraka360** — a marketplace where shops, cafés and bars in Bukhara list
 
 **Navbat360** is an electronic queue system for clinics, banks and service centres: a visitor takes a ticket on a touch terminal, the system picks the room, staff work with one button, and the screen announces every call by voice in Russian, Uzbek and English.
 
-I also run **365store.uz** — an online clothing store with its own catalogue, loyalty and limited drops — and **CRM365**, the system that keeps its stock, orders and sales in one place. For customers abroad there is **UzbekCrafts.com**, an online shop of Uzbek handmade carpets, suzani, ceramics and gifts. And **ComboJaluzi** — a custom ERP for a blinds factory, from orders and production workshops to payroll and a dealer Telegram bot.
+I also run **365store.uz** — an online clothing store with its own catalogue, loyalty and limited drops — and **CRM365**, the system that keeps its stock, orders and sales in one place. For customers abroad there is **UzbekCrafts.com**, an online shop of Uzbek handmade carpets, suzani, ceramics and gifts. And **ComboJaluzi** — a custom ERP for a blinds factory, from orders and production workshops to payroll and a dealer Telegram bot. Plus **Billify** — a CRM for subscription billing and client payments.
 
 My goal is simple: give every restaurant in Uzbekistan modern software that is fast, honest and easy to use.
 
@@ -78,9 +78,6 @@ My goal is simple: give every restaurant in Uzbekistan modern software that is f
       <a href="https://crm.365store.uz"><b>crm.365store.uz →</b></a>
     </td>
   </tr>
-</table>
-
-<table width="66%" align="center">
   <tr>
     <td width="33%" valign="top">
       <a href="https://uzbekcrafts.com"><img src="assets/uzbekcrafts.png" alt="UzbekCrafts.com"></a>
@@ -93,6 +90,12 @@ My goal is simple: give every restaurant in Uzbekistan modern software that is f
       <h3>ComboJaluzi</h3>
       ERP for a blinds manufacturer: orders and dealers, products with barcodes, warehouse, production by workshop from profile to assembly, employees with attendance and piece-rate pay, quality control, analytics, camera monitoring, plus a Telegram bot and mini app for dealers. Russian and Uzbek interface.<br><br>
       <a href="https://combojaluzi.uz"><b>combojaluzi.uz →</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/billify.png" alt="Billify CRM">
+      <h3>Billify</h3>
+      CRM for subscription billing: clients and their plans, payments with periods, upcoming and overdue payments at a glance, monthly revenue charts, reports and PDF export, Telegram notifications. Russian and Uzbek interface.<br><br>
+      <b>Subscription billing CRM</b>
     </td>
   </tr>
 </table>
